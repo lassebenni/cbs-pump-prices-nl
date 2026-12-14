@@ -53473,6 +53473,55 @@
       "BenzineEuro95_1": 2.104,
       "Diesel_2": 2.196,
       "Lpg_3": 1.021
+    },
+    {
+      "ID": 7639,
+      "Perioden": "20261201",
+      "BenzineEuro95_1": 2.102,
+      "Diesel_2": 2.197,
+      "Lpg_3": 1.021
+    },
+    {
+      "ID": 7640,
+      "Perioden": "20261202",
+      "BenzineEuro95_1": 2.102,
+      "Diesel_2": 2.196,
+      "Lpg_3": 1.018
+    },
+    {
+      "ID": 7641,
+      "Perioden": "20261203",
+      "BenzineEuro95_1": 2.12,
+      "Diesel_2": 2.198,
+      "Lpg_3": 1.024
+    },
+    {
+      "ID": 7642,
+      "Perioden": "20261204",
+      "BenzineEuro95_1": 2.143,
+      "Diesel_2": 2.188,
+      "Lpg_3": 1.019
+    },
+    {
+      "ID": 7643,
+      "Perioden": "20261205",
+      "BenzineEuro95_1": 2.132,
+      "Diesel_2": 2.149,
+      "Lpg_3": 1.03
+    },
+    {
+      "ID": 7644,
+      "Perioden": "20261206",
+      "BenzineEuro95_1": 2.133,
+      "Diesel_2": 2.151,
+      "Lpg_3": 1.003
+    },
+    {
+      "ID": 7645,
+      "Perioden": "20261207",
+      "BenzineEuro95_1": 2.138,
+      "Diesel_2": 2.15,
+      "Lpg_3": 1.02
     }
   ]
 }
